@@ -74,7 +74,7 @@ them to `test-photos/`). Training photos are not part of this repository.
 
 ## Article
 
-The story behind it: [orif.cz](https://orif.cz) (Czech and English).
+The story behind it on orif.cz: [English](https://orif.cz/cableguy-usb-cable-tester-that-tells-you-if-the-cable-is-any-good/) · [Česky](https://orif.cz/cs/cableguy-tester-usb-kabelu-ktery-konecne-rekne-jestli-je-kabel-dobry/).
 
 ## License
 
