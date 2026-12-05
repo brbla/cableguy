@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Regresní test detekce</title>
+<style>body{font:14px system-ui;margin:16px}td,th{padding:3px 8px;border-bottom:1px solid #ddd;text-align:left}.ok{color:#080}.bad{color:#c00;font-weight:600}</style></head>
+<body><h1>Regresní test detekce</h1><p id="sum">běží…</p><table id="t"><tr><th>fotka</th><th>LED</th><th>porty</th><th>kabel</th><th>čas</th></tr></table>
+<script type="module">
+import { analyze } from '../quality.js';
+import { classify } from '../cable.js';
+const Q = new URLSearchParams(location.search);
+// 800 = hodnocení fotky v aplikaci; ?w=480 = živý náhled (s ?warm=1 i teplý start z prvního průchodu)
+const W = +(Q.get('w') || 800);
+const fx = await (await fetch(new URLSearchParams(location.search).get('fx') || 'fixtures.json')).json();
+let pass = 0, total = 0;
+const results = [];
+for (const p of fx.photos) {
+  const img = new Image();
+  img.src = '../test-photos/' + p.file;
+  await img.decode();
+  const k = W / img.naturalWidth;
+  const c = document.createElement('canvas');
+  c.width = W; c.height = Math.round(img.naturalHeight * k);
+  const g = c.getContext('2d', { willReadFrequently: true });
+  g.drawImage(img, 0, 0, c.width, c.height);
+  // box 'frame' = kryt zarovnaný na rámeček: výřez má okraj 12 % šířky krytu na každé straně
+  const mFrac = 0.12 / 1.24;
+  const [L, T, R, B] = p.box === 'frame'
+    ? [c.width * mFrac, c.width * mFrac, c.width * (1 - mFrac), c.height - c.width * mFrac]
+    : p.box.map((v) => v * k);
+  const t0 = performance.now();
+  const data = g.getImageData(0, 0, c.width, c.height), box = { x: L, y: T, w: R - L, h: B - T };
+  let rep = analyze(data, box, {});
+  if (Q.get('warm')) rep = analyze(data, box, { prev: rep.reg });
+  const ms = (performance.now() - t0).toFixed(0);
+  const on = rep.leds.filter((l) => l.state === 'on').map((l) => l.id).sort();
+  const exp = p.lit ? [...p.lit].sort() : [];
+  const ledOk = p.lit ? on.join() === [...p.lit].sort().join() : null;
+  const portOk = p.ports ? rep.ports.A.id === p.ports.A && rep.ports.B.id === p.ports.B : null;
+  const cab = classify(on);
+  const cabOk = p.cable ? cab.verdict === p.cable : null;
+  for (const ok of [ledOk, portOk, cabOk]) { if (ok === null) continue; total++; if (ok) pass++; }
+  results.push({ file: p.file, fit: rep.fit, ledOk, portOk, cabOk, on, exp, ports: [rep.ports.A, rep.ports.B], scores: rep.ports.scores, values: rep.leds.map((l) => `${l.id}:${l.v}`).join(' '), cable: cab,
+    scale: k, blobs: rep.blobList, verdict: rep.verdict, issues: rep.issues.map((i) => i.text || i), aligned: rep.aligned, leds: rep.leds.map((l) => [l.id, +l.px.toFixed(1), +l.py.toFixed(1), l.state, l.v, l.core, l.nb, l.hot]) });
+  const cell = (ok, text) => `<td class="${ok === null ? '' : ok ? 'ok' : 'bad'}">${ok === null ? '?' : ok ? '✓' : '✗'} ${text}</td>`;
+  document.getElementById('t').insertAdjacentHTML('beforeend', `<tr><td>${p.file}</td>${cell(ledOk, on.join(' ') || '–')}${cell(portOk, `${rep.ports.A.id || '–'}${rep.ports.A.confident ? '' : '?'} / ${rep.ports.B.id || '–'}${rep.ports.B.confident ? '' : '?'}`)}${cell(cabOk, cab.title)}<td>${ms} ms</td></tr>`);
+}
+document.getElementById('sum').textContent = `${pass}/${total} kontrol prošlo`;
+window.testResults = { pass, total, results };
+</script></body></html>

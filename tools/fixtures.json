@@ -1,0 +1,1543 @@
+{
+ "_note": "Obrys krytu (L,T,R,B v px výřezu) změřen ručně; lit/ports = co je na fotce skutečně vidět. Fotky z 2026-12-05 jsou focené se starým rámečkem 8:7. Fotky s box='frame' jsou focené s rámečkem 1,215 – kryt = rámeček bez okraje 12 %.",
+ "photos": [
+  {
+   "file": "2026-12-05_133221_A_USBA3__B_USBB3.jpg",
+   "box": [
+    175,
+    178,
+    1782,
+    1508
+   ],
+   "lit": [
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4",
+    "A1"
+   ],
+   "ports": {
+    "A": "A_USBA3",
+    "B": "B_USBC"
+   },
+   "cable": "charge",
+   "note": "chybně označeno – kabel je v portu b (USB-C)"
+  },
+  {
+   "file": "2026-12-05_133304_A_USBA3__B_USBC.jpg",
+   "box": [
+    205,
+    205,
+    1770,
+    1497
+   ],
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4"
+   ],
+   "ports": {
+    "A": "A_USBA3",
+    "B": "B_USBC"
+   },
+   "cable": "charge"
+  },
+  {
+   "file": "2026-12-05_133336_A_USBA3__B_LIGHTNING.jpg",
+   "box": [
+    160,
+    235,
+    1735,
+    1535
+   ],
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9"
+   ],
+   "ports": {
+    "A": "A_USBA3",
+    "B": "B_LIGHTNING"
+   },
+   "cable": "ok"
+  },
+  {
+   "file": "2026-12-05_133411_A_USBA2__B_LIGHTNING.jpg",
+   "box": [
+    160,
+    265,
+    1745,
+    1560
+   ],
+   "lit": [
+    "B1",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": {
+    "A": "A_USBA2",
+    "B": "B_LIGHTNING"
+   },
+   "cable": "ok"
+  },
+  {
+   "file": "2026-12-05_133427_A_USBA2__B_LIGHTNING.jpg",
+   "box": [
+    150,
+    250,
+    1740,
+    1550
+   ],
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9"
+   ],
+   "ports": {
+    "A": "A_USBA2",
+    "B": "B_LIGHTNING"
+   },
+   "cable": "ok"
+  },
+  {
+   "file": "2026-12-05_133503_A_USBA2__B_LIGHTNING.jpg",
+   "box": [
+    120,
+    205,
+    1760,
+    1550
+   ],
+   "lit": [],
+   "ports": {
+    "A": null,
+    "B": null
+   },
+   "cable": "none",
+   "note": "tester vypnutý, bez kabelu"
+  },
+  {
+   "file": "2026-12-05_134808_A_USBC__B_MICROB2.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": {
+    "A": "A_USBC",
+    "B": "B_LIGHTNING"
+   },
+   "cable": "ok",
+   "note": "chybně označeno – kabel je v portu e (Lightning); bílý kabel na bílém papíře"
+  },
+  {
+   "file": "2026-12-05_134845_A_USBC__B_MINIB.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": {
+    "A": "A_USBC",
+    "B": "B_LIGHTNING"
+   },
+   "cable": "ok",
+   "note": "chybně označeno – kabel je v portu e (Lightning); bílý kabel na bílém papíře"
+  },
+  {
+   "file": "2026-12-05_134935_A_USBC__B_MINIB.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": {
+    "A": "A_USBC",
+    "B": "B_LIGHTNING"
+   },
+   "cable": "ok",
+   "note": "chybně označeno – kabel je v portu e (Lightning); bílý kabel na bílém papíře"
+  },
+  {
+   "file": "2026-12-05_135041_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": {
+    "A": "A_USBA2",
+    "B": "B_USBC"
+   },
+   "cable": "ok",
+   "note": "deska posunutá ~0,8 řádku proti rámečku"
+  },
+  {
+   "file": "2026-12-05_135046_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": {
+    "A": "A_USBA2",
+    "B": "B_USBC"
+   },
+   "cable": "ok",
+   "note": "deska posunutá proti rámečku"
+  },
+  {
+   "file": "2026-12-05_135106_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": {
+    "A": "A_USBA3",
+    "B": "B_USBC"
+   },
+   "cable": "ok",
+   "note": "deska posunutá ~1 řádek proti rámečku"
+  },
+  {
+   "file": "2026-12-05_135111_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": {
+    "A": "A_USBA3",
+    "B": "B_USBC"
+   },
+   "cable": "ok"
+  },
+  {
+   "file": "2026-12-05_135416_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "A1",
+    "A12",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A9",
+    "B1",
+    "B12",
+    "B4",
+    "B5",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "C↔C jen USB2+nabíjení (pravda ověřena vizuálně na překryvu)"
+  },
+  {
+   "file": "2026-12-05_135601_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "A1",
+    "A10",
+    "A11",
+    "A12",
+    "A2",
+    "A3",
+    "A4",
+    "A8",
+    "A9",
+    "B1",
+    "B10",
+    "B11",
+    "B12",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "C↔C plný, deska bez posunu (pravda ověřena vizuálně na překryvu) · SHIELD svítí (opraveno po kontrole)"
+  },
+  {
+   "file": "2026-12-05_140003_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "A1",
+    "A10",
+    "A11",
+    "A12",
+    "A2",
+    "A3",
+    "A4",
+    "A8",
+    "A9",
+    "B1",
+    "B10",
+    "B11",
+    "B12",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "C↔C plný, posun ~1 řádek (pravda ověřena vizuálně na překryvu) · SHIELD svítí (opraveno po kontrole)"
+  },
+  {
+   "file": "2026-12-05_140232_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "A1",
+    "A10",
+    "A11",
+    "A12",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "B1",
+    "B10",
+    "B11",
+    "B12",
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "C↔C, deska bez krytu, posunutá nahoru (pravda ověřena vizuálně na překryvu) · SHIELD svítí (opraveno po kontrole)"
+  },
+  {
+   "file": "2026-12-05_140807_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "A1",
+    "A12",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A9",
+    "B1",
+    "B12",
+    "B4",
+    "B5",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "C↔C bez krytu (pravda ověřena vizuálně na překryvu)"
+  },
+  {
+   "file": "2026-12-05_140908_A_USBA3__B_MICROB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B10",
+    "B11",
+    "B12",
+    "B2",
+    "B3",
+    "B6",
+    "B7",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "A3↔µB3, jen řada B (pravda ověřena vizuálně na překryvu)"
+  },
+  {
+   "file": "2026-12-05_141049_A_USBC__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "A6",
+    "A7",
+    "B1",
+    "B6",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "C↔Lightning, deska vysoko (pravda ověřena vizuálně na překryvu)"
+  },
+  {
+   "file": "2026-12-05_142141_A_USBA2__B_USBB3__ref.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "ref A2↔B3, za šera (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_142540_A_USBA3__B_USBB3__ref.jpg",
+   "box": "frame",
+   "lit": [
+    "A7",
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "kabel s jedním D vodičem; deska vysoko (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_142527_A_USBA3__B_USBB3__ref.jpg",
+   "box": "frame",
+   "lit": [
+    "A7",
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "ZNÁMÁ CHYBA: nesmyslný vzor + deska vysoko → mřížka o řádek vedle (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_142549_A_USBA3__B_USBB3__ref.jpg",
+   "box": "frame",
+   "lit": [
+    "A7",
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "ZNÁMÁ CHYBA: jako 142527 (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_142622_A_USBA3__B_LIGHTNING__tma.jpg",
+   "box": "frame",
+   "lit": [
+    "A7",
+    "B1",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "tma (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_142825_A_USBA2__B_LIGHTNING__tma.jpg",
+   "box": "frame",
+   "lit": [
+    "A6",
+    "A7",
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "tma (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_141657_NONE__NONE__prazdny.jpg",
+   "box": "frame",
+   "lit": [],
+   "ports": null,
+   "cable": "none",
+   "note": "prázdná deska, neostré (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_143048_A_USBC__B_USBC__cc.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt nasazen, tmavší expozice – LED nepřepálené (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_143149_A_USBC__B_USBC__cc.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt nasazen, tmavší expozice – LED nepřepálené (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_143202_A_USBA3__B_USBB3__tma.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt nasazen, tmavší expozice – LED nepřepálené (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_143241_A_USBC__B_USBC__tma.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt nasazen, tmavší expozice – LED nepřepálené (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_140446_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "B5 svítí slabě (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_140525_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "B5 svítí slabě (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155422_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo, odlesky (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155558_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo, odlesky (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155700_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo, odlesky (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155754_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155827_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155836_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155838_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "bad",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155857_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A7",
+    "A6",
+    "A5",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_155929_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_160123_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B6",
+    "B7",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_160141_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B6",
+    "B7",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_160314_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B6",
+    "B7",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "kryt, denní světlo (ověřeno vizuálně)"
+  },
+  {
+   "file": "2026-12-05_160623_A_USBC__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160630_A_USBC__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160804_A_USBC__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A7",
+    "A6",
+    "A5",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160814_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160831_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160844_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160853_A_USBC__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "A12",
+    "A11",
+    "A10",
+    "A9",
+    "A8",
+    "A4",
+    "A3",
+    "A2",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160937_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160945_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_160959_A_USBA2__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161010_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161018_A_USBA3__B_USBC.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A4",
+    "A1"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161357_A_USBA2__B_USBB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161439_A_USBA3__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B9",
+    "A7",
+    "A6",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161522_A_USBA2__B_MINIB.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161622_A_USBA3__B_MICROB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B6",
+    "B7",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161628_A_USBA3__B_MICROB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B2",
+    "B3",
+    "B6",
+    "B7",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161706_A_USBA2__B_USBB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161714_A_USBA3__B_USBB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161756_A_USBA3__B_USBB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_161813_A_USBA2__B_USBB3.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B6",
+    "B7",
+    "B9",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162152_A_USBA3__B_MICROB2.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162158_A_USBA3__B_MICROB2.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162206_A_USBA3__B_MICROB2.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B9"
+   ],
+   "ports": null,
+   "cable": "charge",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162230_A_USBC__B_MICROB2.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A5",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162237_A_USBC__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A5",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162254_A_USBC__B_LIGHTNING.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B4",
+    "B9",
+    "B12",
+    "A12",
+    "A9",
+    "A7",
+    "A6",
+    "A5",
+    "A4",
+    "A1",
+    "SHIELD"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162327_A_USBA2__B_LIGHTNING__lighting.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  },
+  {
+   "file": "2026-12-05_162344_A_USBA2__B_LIGHTNING__lighting.jpg",
+   "box": "frame",
+   "lit": [
+    "B1",
+    "B9",
+    "A7",
+    "A6"
+   ],
+   "ports": null,
+   "cable": "ok",
+   "note": "sada různých kabelů s krytem (ověřeno vizuálně; záře souseda u B2/B8 není svit)"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# tajné a soukromé: přístupy k hostingu, klíč pro nahrávání, certifikát lokálního serveru
+.deploy.env
+upload-config.php
+upload.php
+tools/deploy.sh
+tools/cert/
+# fotky se nezveřejňují (trénovací fotky, originály z telefonu)
+test-photos/
+docs/raw/
+# obrázek z návodu výrobce – jen pro vlastní potřebu
+docs/treedix-zapojeni.png
+__pycache__/
+# článek pro orif.cz – patří na web, ne do repa
+clanek/

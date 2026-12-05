@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
+  <title>Cableguy – USB tester kabelů</title>
+  <meta name="description" content="Namiř telefon na tester USB kabelů a hned víš: OK, jen nabíjení, nebo vadný. Point your phone at a USB cable tester: OK, charge only, or faulty.">
+  <meta name="apple-mobile-web-app-title" content="Cableguy">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cableguy.brblab.cz/">
+  <meta property="og:title" content="Cableguy – USB cable tester">
+  <meta property="og:description" content="Point your phone at a USB cable tester and get a plain answer: OK, charge only, or faulty. Runs in the browser, nothing is uploaded.">
+  <meta property="og:image" content="https://cableguy.brblab.cz/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-en-title="Cableguy – USB cable tester">
+  <main id="stage">
+    <video id="video" playsinline muted autoplay></video>
+    <img id="still" alt="" hidden>
+    <canvas id="overlay"></canvas>
+    <div id="hint" data-en="Whole board in the frame · phone straight above it">Celá deska v rámečku · telefon kolmo nad deskou</div>
+    <div id="live" hidden><div id="liveVerdict"></div><div id="livePorts"></div></div>
+    <div id="info"></div>
+    <button id="start" class="big" data-en="Start camera">Spustit kameru</button>
+  </main>
+
+  <section id="panel">
+    <div class="row dev-only">
+      <select id="task" aria-label="Úkol"></select>
+    </div>
+    <div class="row dev-only" id="portsA" aria-label="Strana A"></div>
+    <div class="row dev-only" id="portsB" aria-label="Strana B"></div>
+    <div class="row dev-only">
+      <input id="note" type="text" placeholder="poznámka (např. apple-orig)" autocomplete="off" autocapitalize="off">
+      <label class="ghost" for="rawfile" style="padding:8px 10px">Nahrát</label>
+      <input id="rawfile" type="file" accept="image/*" multiple hidden>
+    </div>
+    <div class="row controls">
+      <label class="ghost" for="file" data-en="File">Soubor</label>
+      <input id="file" type="file" accept="image/*" capture="environment" hidden>
+      <button id="size" class="ghost">Rámeček M</button>
+      <button id="shot" class="shutter" disabled aria-label="Vyfotit" data-en-aria="Take photo"></button>
+      <button id="schema" class="ghost" data-en="Layout">Schéma</button>
+      <button id="auto" class="ghost dev-only">Auto</button>
+      <button id="lang" class="ghost public-only">English</button>
+    </div>
+  </section>
+
+  <div id="preview" hidden>
+    <canvas id="previewCanvas"></canvas>
+    <div id="report"></div>
+    <div id="previewName" class="dev-only"></div>
+    <button id="applyPorts" class="ghost wide dev-only" hidden></button>
+    <div class="row controls">
+      <button id="discard" class="ghost">Zahodit</button>
+      <button id="save" class="big">Uložit</button>
+    </div>
+  </div>
+
+  <script type="module" src="capture.js"></script>
+</body>
+</html>
